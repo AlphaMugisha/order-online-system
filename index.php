@@ -313,7 +313,7 @@
         document.querySelectorAll('.ui-sold-text').forEach(el => el.innerText = d.sold);
         document.querySelectorAll('.ui-items').forEach(el => el.innerText = d.items);
         document.querySelectorAll('.ui-total').forEach(el => el.innerText = d.total);
-        document.querySelector('.ui-cash').innerText = d.cash;
+        document.querySelector('.ui-cash').innerText = d.cash;.
     }
 
     function filterMenu() {
