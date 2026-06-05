@@ -4,10 +4,7 @@ if (!isset($_SESSION['admin_logged_in']) || $_SESSION['admin_logged_in'] !== tru
     header("Location: login.php");
     exit();
 }
-include 'db.php';
-?>
-<?php
-include 'db.php';
+include '../includes/db.php';
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $name = $_POST['item_name'];
@@ -18,7 +15,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $stmt->bind_param("sis", $name, $price, $category);
 
     if ($stmt->execute()) {
-        header("Location: admin.php?success=1");
+        header("Location: index.php?success=1");
     } else {
         echo "Error: " . $conn->error;
     }

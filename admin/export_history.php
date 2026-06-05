@@ -5,7 +5,7 @@ if (!isset($_SESSION['admin_logged_in']) || !isset($_SESSION['history_authorized
     exit("Unauthorized Access");
 }
 
-include 'db.php';
+include '../includes/db.php';
 
 // Set headers to force download
 header('Content-Type: text/csv; charset=utf-8');

@@ -13,38 +13,28 @@ if (!isset($_SESSION['history_authorized']) || $_SESSION['history_authorized'] !
     exit();
 }
 
-include 'db.php';
+include '../includes/db.php';
 ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <title>Kigali Marriott | Transaction Archive</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../assets/css/style.css">
     <style>
-        /* Official Marriott Brand Palette */
-        :root { 
-            --marriott-red: #B41F3A; 
-            --chalkboard: #1C1C1C; 
-            --slate: #4D4D4D;
-            --linen: #F4F4F4; 
-            --white: #FFFFFF;
-        }
-
         body { 
-            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; 
-            background: var(--linen); 
-            margin: 0; 
             padding: 40px; 
-            color: var(--chalkboard);
+            background: #f4f4f4;
         }
 
         .container { 
             max-width: 1100px; 
             margin: auto; 
-            background: var(--white); 
+            background: white; 
             padding: 30px; 
             box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-            border-top: 4px solid var(--marriott-red);
+            border-top: 4px solid var(--primary);
+            border-radius: 8px;
         }
 
         .header-flex { 
@@ -57,7 +47,7 @@ include 'db.php';
         }
 
         h1 { 
-            color: var(--marriott-red); 
+            color: var(--primary); 
             font-size: 1.4rem; 
             text-transform: uppercase; 
             letter-spacing: 1px;
@@ -72,7 +62,6 @@ include 'db.php';
 
         th { 
             background: #f9f9f9; 
-            color: var(--slate); 
             padding: 15px; 
             text-align: left; 
             font-size: 0.75rem; 
@@ -100,7 +89,7 @@ include 'db.php';
         .btn-back {
             display: inline-block;
             margin-top: 30px;
-            color: var(--slate);
+            color: #777;
             text-decoration: none;
             font-size: 0.85rem;
         }
@@ -149,7 +138,7 @@ include 'db.php';
         </tbody>
     </table>
 
-    <a href="admin.php" class="btn-back">? Back to Staff Dashboard</a>
+    <a href="index.php" class="btn-back">← Back to Staff Dashboard</a>
 </div>
 
 </body>

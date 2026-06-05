@@ -1,5 +1,5 @@
 <?php
-include 'db.php';
+include '../includes/db.php';
 
 if (isset($_GET['id']) && isset($_GET['current'])) {
     $id = $_GET['id'];
@@ -9,6 +9,6 @@ if (isset($_GET['id']) && isset($_GET['current'])) {
     $stmt->bind_param("ii", $new_status, $id);
     $stmt->execute();
     
-    header("Location: admin.php");
+    header("Location: index.php");
 }
 ?>

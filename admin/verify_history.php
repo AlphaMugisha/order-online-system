@@ -40,7 +40,7 @@ if (isset($_POST['access_history'])) {
             <?php if($error) echo "<div class='error'>$error</div>"; ?>
         </form>
         <br>
-        <a href="admin.php" style="font-size: 0.75rem; color: #999; text-decoration: none;">Return to Dashboard</a>
+        <a href="index.php" style="font-size: 0.75rem; color: #999; text-decoration: none;">Return to Dashboard</a>
     </div>
 </body>
 </html>
